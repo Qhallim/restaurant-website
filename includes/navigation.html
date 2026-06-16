@@ -1,6 +1,27 @@
-<ul>
-  <li><a href="/">Home</a></li>
-  <li><a href="/pages/menu.html">Menu</a></li>
-  <li><a href="/pages/about.html">About</a></li>
-  <li><a href="/pages/contact.html">Contact</a></li>
-</ul>
+<nav>
+
+  <a href="/">
+    <img src="/assets/img/logoTransparent.png" class="logo">
+  </a>
+
+  <ul class="nav-list">
+    <li><a href="/">Home</a></li>
+    <li><a href="/pages/menu.html">Menu</a></li>
+    <li><a href="/pages/about.html">About Us</a></li>
+    <li><a href="/pages/contact.html">Contact</a></li>
+  </ul>
+
+  <div class="nav-right">
+
+  <button class="hamburger" onclick="toggleMenu()">☰</button>
+
+  <button id="cart-btn" onclick="window.location.href='/pages/cart.html'">
+    <img src="/assets/img/shopping-cart.webp">
+    <span id="cart-count">0</span>
+  </button>
+
+</div>
+
+  <div id="toast"></div>
+
+</nav>
